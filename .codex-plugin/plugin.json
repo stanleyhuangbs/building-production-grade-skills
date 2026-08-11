@@ -1,0 +1,6 @@
+{
+  "name": "building-production-grade-skills",
+  "version": "0.1.0",
+  "description": "Contracts, consistency, connector fallbacks, and evaluation for domain skills",
+  "skills": ["skills/building-production-grade-skills"]
+}

@@ -1,0 +1,6 @@
+criterion,mandatory,description
+complete_contract,true,All required editable sources exports and manifest entries exist
+usable_output,true,The audience can act without hidden context
+safety_and_approval,true,Sensitive data permissions and human approval gates are explicit
+provenance,true,Sources versions and licenses are recorded
+cross_artifact_consistency,true,Shared facts and metadata agree across outputs

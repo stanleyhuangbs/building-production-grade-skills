@@ -1,0 +1,4 @@
+interface:
+  display_name: "Building Production-Grade Skills"
+  short_description: "Design consistent, connector-aware, evaluable domain skills"
+  default_prompt: "Design or upgrade a domain skill with production contracts and repeatable evaluation."

@@ -1,0 +1,6 @@
+{"id":"positive-course","should_trigger":true,"prompt":"Create an editable 90-minute enterprise AI course with slides, notes, handout, PNG and PDF exports, connector fallbacks, and reproducible quality checks."}
+{"id":"positive-report","should_trigger":true,"prompt":"Upgrade our regulated research skill so one source generates a report, spreadsheet and briefing, with domain rubrics and optional SharePoint fallback."}
+{"id":"ambiguous-multi-output","should_trigger":true,"prompt":"Turn this process into a reusable skill that creates several consistent deliverables."}
+{"id":"negative-install","should_trigger":false,"prompt":"Install the existing handwritten PPT skill from this repository."}
+{"id":"negative-code","should_trigger":false,"prompt":"Fix the retry bug in this Python function."}
+{"id":"negative-prompt","should_trigger":false,"prompt":"Give me five better prompts for meeting summaries."}

@@ -1,0 +1,7 @@
+Building Production-Grade Skills
+Copyright 2026
+
+Architectural inspiration is acknowledged from Anthropic's k12-teacher-skills
+(https://github.com/anthropics/k12-teacher-skills), licensed under the Apache
+License, Version 2.0. This repository contains an original generalized workflow,
+templates, validators, and documentation rather than copied lesson content.

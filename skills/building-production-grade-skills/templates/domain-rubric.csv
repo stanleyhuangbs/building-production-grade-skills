@@ -1,0 +1,5 @@
+criterion,mandatory,description
+domain_terminology,true,Terms are correct and defined for the audience
+domain_structure,true,Required domain sections and sequence are present
+domain_failure_modes,true,Common errors and mitigations are explicit
+domain_density,true,Each section meets the domain information-density rule

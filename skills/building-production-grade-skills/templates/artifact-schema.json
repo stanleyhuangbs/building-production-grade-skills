@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "title": "",
+    "version": "1.0.0",
+    "domain": "",
+    "audience": ""
+  },
+  "shared": {},
+  "artifacts": [],
+  "validation": {
+    "required_outputs": [],
+    "consistent_fields": ["title", "version"],
+    "required_shared_ids": []
+  },
+  "provenance": []
+}
